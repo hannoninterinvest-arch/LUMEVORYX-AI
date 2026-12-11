@@ -1,7 +1,4 @@
 import type { Metadata } from 'next'
-import { Syne, Inter } from 'next/font/google'
 import './globals.css'
-const syne = Syne({ subsets: ['latin'], variable: '--font-syne', display: 'swap' })
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
-export const metadata: Metadata = { title: 'LUMEVORYX AI — Beyond Advertising', description: 'AI-powered advertising, immersive 3D content and digital display concepts. Tunis, Tunisia.' }
-export default function RootLayout({ children }: { children: React.ReactNode }) { return <html lang="en" className={syne.variable+' '+inter.variable+' dark'}><body>{children}</body></html> }
+export const metadata: Metadata = {metadataBase:new URL('https://lumevoryx-ai.vercel.app'),title:'LUMEVORYX AI | Beyond Advertising. Beyond Reality.',description:'Creative technology studio in Tunisia. AI advertising, anamorphic 3D content and immersive digital displays.',alternates:{canonical:'/'},openGraph:{type:'website',title:'LUMEVORYX AI',description:'AI-powered advertising and immersive visual experiences.',url:'/'},robots:{index:true,follow:true}}
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en" suppressHydrationWarning><body>{children}</body></html>}

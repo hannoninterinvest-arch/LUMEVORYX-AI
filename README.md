@@ -1,7 +1,4 @@
-# LUMEVORYX AI
+# LUMEVORYX AI — Studio v2
+Next.js App Router, TypeScript, React 19, Node 22 and Vercel. Original responsive interface with English/French/Arabic and persistent theme controls. Initial Creative Portfolio MIT attribution retained in LICENSE.
 
-Next.js showcase adapted from [Creative Portfolio](https://github.com/satya00089/Creative-Portfolio) by Satya Subudhi under the MIT license (see LICENSE).
-
-Install: `npm install`. Run `npm run dev`. Verify with `npm run build`. Import into Vercel as a Next.js project.
-
-Prototype videos: edit `src/data/portfolio.ts`, setting `videoUrl` on each entry to a direct browser-playable MP4 or WebM HTTPS URL or `/videos/file.mp4`. Set `heroVideo` for the optional muted hero video. Concept placeholders are not finished client projects. Contact uses the temporary HANNON corporate email. No backend is connected.
+Run npm install, npm run typecheck, npm run build. The site is statically rendered; no database or authentication required for public presentation. Actual video sources are configured in src/data/showcase.ts. Use direct HTTPS MP4/WebM links from a dedicated media CDN with poster and captions as appropriate; do not commit large films. Placeholder artwork is a design illustration, not actual prototype footage. Temporary contact email is HANNON's. Neon + protected admin and media ingestion are future additions, not activated. Language switch is client-side; default SEO language English. Theme and language preferences only use local storage. No analytics/tracking enabled.
